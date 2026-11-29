@@ -64,7 +64,7 @@ True engineering mastery starts with core fundamentals. Building database schema
 * **Name:** Aashik Pandit (`AashikML`)
 * **Background:** Class 9 Student & Data Engineering Builder
 * **GitHub:** [github.com/AashikML](https://github.com)
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **LinkedIn:** [://linkedin.com]([https://www.://linkedin.com](https://www.linkedin.com/in/aashikml/).
 * **X (Twitter):** [@TheAashikML](https://x.com/TheAashikML)
 * **Email:** [aashikpandit.ml@gmail.com](mailto:aashikpandit.ml@gmail.com)
 
