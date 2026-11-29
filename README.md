@@ -1,5 +1,3 @@
-# ⚡ The Data Refinery
-
 ![Python](https://shields.io)
 ![SQLite](https://shields.io)
 ![Pandas](https://shields.io)
